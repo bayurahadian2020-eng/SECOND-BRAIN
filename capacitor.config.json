@@ -1,0 +1,9 @@
+{
+  "appId": "com.secondbrain.app",
+  "appName": "SECOND BRAIN",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false
+  }
+}
